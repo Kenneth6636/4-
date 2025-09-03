@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Data Center Interview Q&A 中英文对照</title>
+  <style>
+    body { font-family: Arial, sans-serif; line-height: 1.8; background: #f9f9f9; padding: 20px; }
+    h1 { text-align: center; color: #0073e6; }
+    details { margin: 12px 0; padding: 12px; background: #fff; border: 1px solid #ddd; border-radius: 6px; white-space: pre-line; word-wrap: break-word; }
+    summary { font-weight: bold; cursor: pointer; }
+    .section p { margin: 6px 0; }
+    button { margin: 8px 4px; padding: 6px 10px; background: #0073e6; color: #fff; border: none; border-radius: 4px; cursor: pointer; }
+    button:hover { background: #005bb5; }
+  </style>
+  <script>
+    function copyContent(id) {
+      const text = document.getElementById(id).innerText;
+      navigator.clipboard.writeText(text).then(() => { alert('已复制到剪贴板'); });
+    }
+    function printContent() { window.print(); }
+  </script>
+</head>
+<body>
+  <h1>Data Center Interview Q&A (中英文对照)</h1>
+
+  <details open>
+    <summary>1. Can you explain the difference between SFP, SFP+, and QSFP?</summary>
+    <div id="q1" class="section">
+      <p><b>English:</b></p>
+      <p>SFP is Small Form-factor Pluggable and usually supports up to 1 Gbps.</p>
+      <p>SFP+ is the enhanced version that supports 10 Gbps.</p>
+      <p>QSFP means Quad SFP, which has four channels and supports higher speeds such as 40 Gbps or 100 Gbps.</p>
+      <p>In short, the main difference is bandwidth capacity.</p>
+      <p><b>中文：</b></p>
+      <p>SFP 是小型可插拔模块，通常支持最高 1 Gbps。</p>
+      <p>SFP+ 是增强版，可以支持 10 Gbps。</p>
+      <p>QSFP 是四通道模块，支持更高带宽，例如 40 Gbps 或 100 Gbps。</p>
+      <p>简单来说，它们的主要区别就是带宽能力。</p>
+    </div>
+    <button onclick="copyContent('q1')">复制 Copy</button>
+  </details>
+
+  <details>
+    <summary>2. A server is not powering on after installation, how would you troubleshoot?</summary>
+    <div id="q2" class="section">
+      <p><b>English:</b></p>
+      <p>First, I would check the power source and make sure the server is properly connected to redundant PDUs.</p>
+      <p>Next, I would verify the power cables and ensure they are firmly plugged in.</p>
+      <p>Then, I would check the server’s power button, LEDs, and try reseating the power supplies.</p>
+      <p>If still not working, I would connect to the iDRAC/iLO interface to check hardware logs and escalate if necessary.</p>
+      <p><b>中文：</b></p>
+      <p>首先，我会检查电源是否正常，并确认服务器是否接入冗余 PDU。</p>
+      <p>接着，我会检查电源线是否牢固插好。</p>
+      <p>然后，我会查看电源按钮和指示灯，并尝试重新插拔电源模块。</p>
+      <p>如果依然无法开机，我会通过 iDRAC/iLO 查看硬件日志，并在必要时上报。</p>
+    </div>
+    <button onclick="copyContent('q2')">复制 Copy</button>
+  </details>
+
+  <details>
+    <summary>3. You receive multiple urgent tickets at the same time, how do you prioritize?</summary>
+    <div id="q3" class="section">
+      <p><b>English:</b></p>
+      <p>I would first assess the impact of each ticket. Issues affecting critical systems or many users will take priority.</p>
+      <p>Second, I would follow the SLA (Service Level Agreement) and escalation guidelines.</p>
+      <p>Finally, I would communicate with the requesters and my team to set clear expectations and provide updates.</p>
+      <p><b>中文：</b></p>
+      <p>我会首先评估每个工单的影响程度，影响关键系统或大量用户的问题优先处理。</p>
+      <p>其次，我会根据 SLA（服务等级协议）和升级流程来安排优先级。</p>
+      <p>最后，我会和用户以及团队保持沟通，明确预期并及时反馈进展。</p>
+    </div>
+    <button onclick="copyContent('q3')">复制 Copy</button>
+  </details>
+
+  <details>
+    <summary>4. If a cable is mislabeled, what steps do you take to fix it?</summary>
+    <div id="q4" class="section">
+      <p><b>English:</b></p>
+      <p>I would first trace the cable physically to confirm both ends.</p>
+      <p>Then, I would verify the connection with documentation or by testing.</p>
+      <p>After confirmation, I would relabel both ends correctly with clear and durable labels.</p>
+      <p>Finally, I would update the cable records to avoid confusion in the future.</p>
+      <p><b>中文：</b></p>
+      <p>我会先沿着线缆实际跟踪，确认两端位置。</p>
+      <p>然后，通过文档或测试来验证连接是否正确。</p>
+      <p>确认无误后，我会在两端重新贴上清晰、耐用的标签。</p>
+      <p>最后，我会更新线缆文档，避免今后出现混乱。</p>
+    </div>
+    <button onclick="copyContent('q4')">复制 Copy</button>
+  </details>
+
+  <button onclick="printContent()">打印 Print</button>
+</body>
+</html>
